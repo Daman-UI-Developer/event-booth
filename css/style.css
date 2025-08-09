@@ -5334,6 +5334,7 @@ img {
 .share-detail-lbl input[type="date"]::before {
   color: #33333380;
   content: attr(placeholder) !important;
+  position: absolute;
 }
 
 .share-detail-lbl input[type="date"]:focus, .share-detail-lbl input[type="date"]:valid {
@@ -5366,6 +5367,7 @@ img {
 .share-detail-lbl input[type="time"]::before {
   color: #33333380;
   content: attr(placeholder) !important;
+  position: absolute;
 }
 
 .share-detail-lbl input[type="time"]:focus, .share-detail-lbl input[type="time"]:valid {
